@@ -2,7 +2,7 @@
 // URL GOOGLE APPS SCRIPT
 //=================================================
 
-const URL_WEB_APP = "https://script.google.com/macros/s/AKfycbwn9ZBak0u0AiEC4pwDW9q8UtTcsr_qCXzrDQ5MpxMqzqoIyCLZCMpb8CijnsGpc494Sg/exec";
+const URL_WEB_APP = "https://script.google.com/macros/s/AKfycbxi2YFrbTwW0E0lM9JukyAI-PW2EEWjwNu3mnI0P0EokKCik-JC1NTzzTHEzdYyHeGR/exec";
 
 
 //=================================================
@@ -11,18 +11,14 @@ const URL_WEB_APP = "https://script.google.com/macros/s/AKfycbwn9ZBak0u0AiEC4pwD
 
 const guru = [
 
-{username:"fredi",password:"12345",nama:"Fredi Setiyawan"},
-{username:"hari",password:"12345",nama:"Hariyanto"},
-{username:"susan",password:"12345",nama:"Susanah"},
-{username:"wawa",password:"12345",nama:"Wawa Lestari"},
-{username:"rita",password:"12345",nama:"Rita Kusumastuti"},
-{username:"khomsi",password:"12345",nama:"Khomsibun Rohman"},
-{username:"siti",password:"12345",nama:"Siti Zahrotun"},
-{username:"mujib",password:"12345",nama:"Mujib Ridwan"},
-{username:"yuli",password:"12345",nama:"Yuli Lusiana"},
-{username:"khalimah",password:"12345",nama:"Khalimatun Nasihah"},
-{username:"nurlita",password:"12345",nama:"Nurlita Utami"}
-
+{username:"esti",password:"BudiMu",nama:"SRI PANGESTI"},
+{username:"rahayu",password:"BudiMu",nama:"RAHAYU KHOLIFAH"},
+{username:"zhendy",password:"BudiMu",nama:"ZHENDY MAYYASA"},
+{username:"ulfah",password:"BudiMu",nama:"MINATI ULFAH"},
+{username:"putri",password:"BudiMu",nama:"PUTRI AZZAHRA SABILA MAKMUN"},
+{username:"rumaisha",password:"BudiMu",nama:"RUMAISHA SUHAIMA"},
+{username:"ayun",password:"BudiMu",nama:"AYUN CHOFIFAH"},
+{username:"eva",password:"BudiMu",nama:"EVA NOVIA NUR KHASANAH"},
 ];
 
 
