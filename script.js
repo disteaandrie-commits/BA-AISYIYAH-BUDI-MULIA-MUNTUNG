@@ -18,7 +18,7 @@ const guru = [
 {username:"putri",password:"BudiMu",nama:"PUTRI AZZAHRA SABILA MAKMUN"},
 {username:"rumaisha",password:"BudiMu",nama:"RUMAISHA SUHAIMA"},
 {username:"ayun",password:"BudiMu",nama:"AYUN CHOFIFAH"},
-{username:"eva",password:"BudiMu",nama:"EVA NOVIA NUR KHASANAH"},
+{username:"eva",password:"BudiMu",nama:"EVA NOVIA NUR HASANAH"},
 ];
 
 
